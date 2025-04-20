@@ -4,8 +4,6 @@ Professor Diego Nunes Brandao
 2024-202x
 ***
 
-## Versioning
-
 > **19th April 2025 V1.0**
 * 🎨 Inicial Idea Blurp to Adapt from the Original C code to C#
 * Should solve 2D wave equation with CFL Condition checked
