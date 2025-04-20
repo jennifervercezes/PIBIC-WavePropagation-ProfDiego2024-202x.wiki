@@ -1,16 +1,11 @@
-# Scholarship Project PIBIC-WavePropagation
-UFRJ Undergrad. Student Jennifer Vercezes Fernandes 
-Professor Diego Nunes Brandao 
-2024-202x
-***
 
-> **19th April 2025 V1.0**
+## > **19th April 2025 V1.0**
 * 🎨 Inicial Idea Blurp to Adapt from the Original C code to C#
 * Should solve 2D wave equation with CFL Condition checked
 * Should adapt the code only for the case of an uniform velocity field (function c, case 1)
 * Should Instance at Class Wave but Allocates only in Start() Method Call for flexibility of memory usage at RunTime.
 
-> **20th April 2025 V1.1**
+## > **20th April 2025 V1.1**
 * Script Application done via MonoBehavior to the GameObject 
 * Now Updates the simulation in RealTime using the Update() Method
 * Uses a Grid Generated from Small Sprites to Animate the Wave Propagation
@@ -20,7 +15,7 @@ Professor Diego Nunes Brandao
 
 ![MixedWaves-V1 1, size = 0.1](https://github.com/user-attachments/assets/c8663312-a1d8-4788-9c12-e384a7ef2810)
 
-> **20th April 2025 V1.2**
+## > **20th April 2025 V1.2**
 * Uses a single mesh with particles (mapped vertices) as grid points, for better performance
 * Added a mapped color gradient (heatmap) to demonstrate the wave's intensity
 * Added a Material Map to generate the points using particles
