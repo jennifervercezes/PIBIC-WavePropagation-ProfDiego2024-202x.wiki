@@ -20,12 +20,7 @@ Professor Diego Nunes Brandao
 * The complexity of code grows in a 2^n spawning GameObjects that Update every other frame in the Coroutine
 * Shows Reflection for in finite grid with no attenuations (no transmission loss at interfaces because of reflection, diffraction, absorption or scattering) and shows patterns from bending effects with the interference of two or more waves shocking.
 
-![wave (1)](https://github.com/user-attachments/assets/a68a86f8-9b12-498c-aa50-87d30537aa4d)
-![wave (2)](https://github.com/user-attachments/assets/b51be6d3-487f-4f95-9f73-619ae7f3bb41)
-![wave (3)](https://github.com/user-attachments/assets/8f04c202-bb42-4047-8173-6535310eacee)
-![wave (4)](https://github.com/user-attachments/assets/e556277c-7f41-4dd6-83bf-86d4f531d960)
-![wave (5)](https://github.com/user-attachments/assets/1e81347e-6223-4047-b7a7-37206bb4a033)
-
+![MixedWaves-V1 1](https://github.com/user-attachments/assets/c8663312-a1d8-4788-9c12-e384a7ef2810)
 
 > **20th April 2025 V1.2**
 * Uses a single mesh with particles (mapped vertices) as grid points, for better performance
