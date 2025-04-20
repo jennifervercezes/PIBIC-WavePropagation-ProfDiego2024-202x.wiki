@@ -1,7 +1,7 @@
 # Scholarship Project PIBIC-WavePropagation
-UFRJ Undergrad. Student Jennifer Vercezes Fernandes 
-Professor Diego Nunes Brandao 
-2024-202x
+UFRJ Undergrad. Student Jennifer Vercezes Fernandes <br /> 
+Professor Diego Nunes Brandao <br /> 
+2024-202x <br /> 
 ***
 ## Introduction
 ## Conclusions
