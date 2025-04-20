@@ -1,17 +1,27 @@
 # Welcome to my Scholarship Project PIBIC-WavePropagation-ProfDiego2024-202x Wiki!
 ## Goals 
-
-![wave(1)](https://github.com/user-attachments/assets/3bc0c1a6-2984-4c22-b78c-929a026b9907)
-This is a PlaceHolder Free Use Image while there is no photos of the Deformed Mesh working, it will be posted in here for this Project when updated.
-
 ***
 
-> **19-20th April 2025 GOALS**
-* 📐 Solve 2D wave equation with CFL Condition checked
-* ⚡ Adapt the code only for the case of an uniform velocity field (function c, case 1)
-* 📦 Instance at Class Wave but Allocate only in Start() Method Call for flexibility of memory usage at RunTime.
-* 🌀 Update the simulation in RealTime using the Update() Method
-* 🧩 Using a MonoBehavior make the Quad Object Mesh to be deformable via Script
+> **19th April 2025 V1.0**
+* 🎨 Inicial Idea Blurp to Adapt from the Original C code to C#
+* Should solve 2D wave equation with CFL Condition checked
+* Should adapt the code only for the case of an uniform velocity field (function c, case 1)
+* Should Instance at Class Wave but Allocates only in Start() Method Call for flexibility of memory usage at RunTime.
+
+> **20th April 2025 V1.1**
+* Script Application done via MonoBehavior to the GameObject 
+* Now Updates the simulation in RealTime using the Update() Method
+* Uses a Grid Generated from Small Sprites to Animate the Wave Propagation
+* Arcaic, Programatic and Probably Unrealistic Waves, but only meant to test the wave Animation Methods Available
+* The complexity of code grows in a 2^n spawning GameObjects that Update every other frame in the Coroutine
+* Shows Reflection for in finite grid with no attenuations (no transmission loss at interfaces because of reflection, diffraction, absorption or scattering) and shows patterns from bending effects with the interference of two or more waves shocking.
+
+> **20th April 2025 V1.2**
+* Uses a single mesh with particles (mapped vertices) as grid points, for better performance
+* Added a mapped color gradient (heatmap) to demonstrate the wave's intensity
+* Added a Material Map to generate the points using particles
+* Added a public waveCount parameter to control how many wave sources appear at RunTime
+* The Mesh Mapped Wave Need fixes to behave like the grid one while keeping the optimization of using a mesh.
 
 ***
 
