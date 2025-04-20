@@ -4,7 +4,7 @@ Professor Diego Nunes Brandao
 2024-202x
 ***
 
-## Goals 
+## Versioning
 
 > **19th April 2025 V1.0**
 * 🎨 Inicial Idea Blurp to Adapt from the Original C code to C#
@@ -30,6 +30,3 @@ Professor Diego Nunes Brandao
 * The Mesh Mapped Wave Need fixes to behave like the grid one while keeping the optimization of using a mesh.
 
 ***
-
-## Documentation
-## Conclusions
